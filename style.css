@@ -1,0 +1,79 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f9fafa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; 
+      font-size: 18px;
+    }
+
+    #container{
+        width: 100%;
+        height: 370px;
+        background-color: #f8f9fa;
+        box-shadow: 0 6px 20px 8px rgba(0,0,0,0.1);
+    }
+
+    .timeline {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      width: 100%;
+      max-width: 2000px;
+      margin: 100px auto;
+      padding-top: 20px;
+      
+    }
+
+    /* Line */
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 70px;
+      
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(to right, rgb(135, 135, 252) 50%, #20c997 50%);
+    }
+
+    /* Dots */
+    .dot {
+      position: relative;
+      width: 20px;
+      height: 20px;
+      background: #007bff;
+      border-radius: 50%;
+      top: -10px;
+      z-index: 1;
+    }
+
+    /* First dot in green */
+    .dot.green {
+      background: #20c997;
+    }
+
+    /* Timeline cards */
+    .card {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+     
+      text-align: center;
+      width: 220px;
+      margin: 20px;
+    }
+
+    .card h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+
+    }
